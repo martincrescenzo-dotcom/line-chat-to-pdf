@@ -1,0 +1,13 @@
+[LINE] Chat history with Alex Example
+Saved on: 2024/01/20, 10:00
+
+Fri, 01/05/2024
+12:00 AM	Alex Example	Test message at midnight
+09:15 AM	Sam Demo	"First line
+Second line"
+12:00 PM	Alex Example	[Sticker]
+03:45 PM	Sam Demo	[Photo]
+2024.01.19 Friday
+00:10	Alex Example	Military time
+PM 01:20	Sam Demo	<script>alert("test")</script>
+01:21 PM	Sam Demo	Column A	Column B
